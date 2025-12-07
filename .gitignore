@@ -1,0 +1,42 @@
+# --- Node ---
+node_modules/
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Environment Variables ---
+.env
+.env.local
+.env.development
+.env.production
+
+# --- Logs ---
+logs/
+*.log
+logs/*.log
+
+# --- SQLite Database ---
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# --- Build Artifacts ---
+dist/
+build/
+.cache/
+.vite/
+
+# --- Editor Files ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Frontend ---
+frontend/rfp_ui/node_modules/
+frontend/rfp_ui/dist/
+
+# --- Backend ---
+backend/node_modules/
+backend/dist/
